@@ -109,4 +109,9 @@ layouts.withPage.post page
 <li>Folien [ <a href="https://raw.githubusercontent.com/OliverKovacs/ti/refs/heads/main/ex12/slides.pdf">pdf</a>, <a href="https://raw.githubusercontent.com/OliverKovacs/ti/refs/heads/main/ex12/slides.tex">tex</a> ]</li>
 <li>Aufgaben [ <a href="https://raw.githubusercontent.com/OliverKovacs/ti/refs/heads/main/ex12/tasks.pdf">pdf</a> ]</li>
 </ul>
+
+<h3 class="plain">Woche 13 (17. 12.)</h3>
+<ul class="dash">
+<li>Folien [ <a href="https://raw.githubusercontent.com/OliverKovacs/ti/refs/heads/main/ex13/slides.pdf">pdf</a>, <a href="https://raw.githubusercontent.com/OliverKovacs/ti/refs/heads/main/ex13/slides.tex">tex</a> ]</li>
+</ul>
 ''
